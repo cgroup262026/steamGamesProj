@@ -1,0 +1,71 @@
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\bin\Release\net6.0\appsettings.Development.json
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\bin\Release\net6.0\appsettings.json
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\bin\Release\net6.0\HomeWork1.exe
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\bin\Release\net6.0\HomeWork1.deps.json
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\bin\Release\net6.0\HomeWork1.runtimeconfig.json
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\bin\Release\net6.0\HomeWork1.dll
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\bin\Release\net6.0\HomeWork1.pdb
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\bin\Release\net6.0\Microsoft.OpenApi.dll
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\bin\Release\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\bin\Release\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\bin\Release\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.csproj.AssemblyReference.cache
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.AssemblyInfoInputs.cache
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.AssemblyInfo.cs
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.csproj.CoreCompileInputs.cache
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\staticwebassets.build.json
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\staticwebassets.development.json
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\staticwebassets\msbuild.HomeWork1.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\staticwebassets\msbuild.build.HomeWork1.props
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\staticwebassets\msbuild.buildMultiTargeting.HomeWork1.props
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\staticwebassets\msbuild.buildTransitive.HomeWork1.props
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\staticwebassets.pack.json
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\scopedcss\bundle\HomeWork1.styles.css
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.csproj.Up2Date
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.dll
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\refint\HomeWork1.dll
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.pdb
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.genruntimeconfig.cache
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\ref\HomeWork1.dll
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\bin\Release\net6.0\appsettings.Development.json
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\bin\Release\net6.0\appsettings.json
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\bin\Release\net6.0\HomeWork1.exe
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\bin\Release\net6.0\HomeWork1.deps.json
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\bin\Release\net6.0\HomeWork1.runtimeconfig.json
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\bin\Release\net6.0\HomeWork1.dll
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\bin\Release\net6.0\HomeWork1.pdb
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\bin\Release\net6.0\Microsoft.OpenApi.dll
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\bin\Release\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\bin\Release\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\bin\Release\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.csproj.AssemblyReference.cache
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.AssemblyInfoInputs.cache
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.AssemblyInfo.cs
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.csproj.CoreCompileInputs.cache
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\staticwebassets.build.json
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\staticwebassets.development.json
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\staticwebassets\msbuild.HomeWork1.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\staticwebassets\msbuild.build.HomeWork1.props
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\staticwebassets\msbuild.buildMultiTargeting.HomeWork1.props
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\staticwebassets\msbuild.buildTransitive.HomeWork1.props
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\staticwebassets.pack.json
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\scopedcss\bundle\HomeWork1.styles.css
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.csproj.Up2Date
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.dll
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\refint\HomeWork1.dll
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.pdb
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\HomeWork1.genruntimeconfig.cache
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\obj\Release\net6.0\ref\HomeWork1.dll
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\bin\Release\net6.0\BCrypt.Net-Next.dll
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\bin\Release\net6.0\System.Data.SqlClient.dll
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\bin\Release\net6.0\runtimes\win-arm64\native\sni.dll
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\bin\Release\net6.0\runtimes\win-x64\native\sni.dll
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\bin\Release\net6.0\runtimes\win-x86\native\sni.dll
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\bin\Release\net6.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+C:\Users\roeij\RUPPIN\Second year\Semester B\Backend course\Chores\HomeWork1\HomeWork1\bin\Release\net6.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll

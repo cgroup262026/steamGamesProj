@@ -1,0 +1,11 @@
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\PubTmp\Out\HomeWork1.exe
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\PubTmp\Out\appsettings.Development.json
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\PubTmp\Out\appsettings.json
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\PubTmp\Out\HomeWork1.dll
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\PubTmp\Out\HomeWork1.deps.json
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\PubTmp\Out\HomeWork1.runtimeconfig.json
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\PubTmp\Out\HomeWork1.pdb
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\PubTmp\Out\Microsoft.OpenApi.dll
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\PubTmp\Out\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\roeij\RUPPIN\Backend course\HomeWork1\HomeWork1\obj\Release\net6.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerUI.dll
