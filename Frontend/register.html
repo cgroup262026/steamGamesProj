@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register - Steam Games</title>
+    <link href="StyleSheet2.css" rel="stylesheet" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="utility.js"></script>
+</head>
+<body>
+
+    <div class="form-container">
+        <h1>Register</h1>
+
+        <form id="registerForm">
+            <div class="input-group">
+                <label class="required-label">ID</label>
+                <input type="number" id="regId" placeholder="Enter your ID number" required>
+            </div>
+
+            <div class="input-group">
+                <label class="required-label">Name</label>
+                <input type="text" id="regName" placeholder="Enter your name" required>
+            </div>
+
+            <div class="input-group">
+                <label class="required-label">Email</label>
+                <input type="email" id="regEmail" placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label class="required-label">Password</label>
+                <input type="password" id="regPassword" placeholder="Min 8 chars, 1 uppercase, 1 number" required>
+            </div>
+
+            <div class="input-group checkbox-group">
+                <label>
+                    <input type="checkbox" id="regActive" checked>
+                    Active Account
+                </label>
+            </div>
+
+            <button type="submit" class="btn-neon">Register</button>
+        </form>
+
+        <p id="registerError" class="error"></p>
+        <p id="registerSuccess" class="success"></p>
+
+        <p class="link-text">
+            Already have an account? <a href="login.html">Log in here</a>
+        </p>
+    </div>
+
+    <script src="loginANDreg.js"></script>
+</body>
+</html>

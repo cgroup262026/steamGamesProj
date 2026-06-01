@@ -1,0 +1,750 @@
+﻿/* =========================================
+   Theme Variables (Dark/Neon Gamer Theme)
+   ========================================= */
+:root {
+    --bg-body: #0b0c10;
+    --bg-card: #1f2833;
+    --neon-cyan: #66fcf1;
+    --neon-cyan-dim: #45a29e;
+    --neon-magenta: #ff007f;
+    --text-main: #ffffff;
+    --text-muted: #c5c6c7;
+    --radius-card: 16px;
+    --radius-badge: 6px;
+    --transition-fast: 0.2s ease;
+    --transition-bounce: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+body {
+    background-color: var(--bg-body);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-main);
+    margin: 0;
+    padding: 0;
+}
+
+/* =========================================
+   Grid Layout
+   ========================================= */
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.empty-state {
+    grid-column: 1 / -1; /* טריק של Seniors: מאלץ את הדיב לתפוס את כל רוחב הגריד */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.02);
+    border: 2px dashed rgba(102, 252, 241, 0.2);
+    border-radius: var(--radius-card);
+    color: var(--text-muted);
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    animation: fadeIn var(--transition-fast);
+}
+
+    /* מוסיף אייקון של שלט משחק שבור/אפור מעל הטקסט בלי להשתמש בספריות חיצוניות */
+    .empty-state::before {
+        content: '🎮';
+        font-size: 4rem;
+        margin-bottom: 20px;
+        opacity: 0.3;
+        filter: grayscale(100%);
+    }
+
+    .empty-state::after {
+        display: block;
+        font-size: 0.9rem;
+        color: var(--neon-cyan-dim);
+        margin-top: 10px;
+        font-weight: 500;
+        text-transform: none;
+    }
+
+/* =========================================
+   Game Card Container
+   ========================================= */
+.game-card {
+    background: var(--bg-card);
+    border-radius: var(--radius-card);
+    overflow: hidden;
+    position: relative;
+    border: 2px solid transparent;
+    display: flex;
+    flex-direction: column;
+    transition: transform var(--transition-bounce), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+    /* The Magic Hover Effect */
+    .game-card:hover {
+        transform: translateY(-10px);
+        border-color: var(--neon-cyan);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.8), 0 0 20px rgba(102, 252, 241, 0.2);
+    }
+
+/* =========================================
+   Image & Overlays
+   ========================================= */
+.card-image-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+}
+
+    .card-image-wrapper img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform var(--transition-bounce);
+    }
+
+.game-card:hover .card-image-wrapper img {
+    transform: scale(1.1); /* Slight zoom on hover */
+}
+
+/* Gradient overlay to blend image into background */
+.card-image-wrapper::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40%;
+    background: linear-gradient(to top, var(--bg-card) 0%, transparent 100%);
+}
+
+.platform-overlay {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(4px);
+    padding: 6px 10px;
+    border-radius: var(--radius-badge);
+    color: var(--neon-cyan);
+    font-size: 0.9rem;
+    z-index: 2;
+    border: 1px solid rgba(102, 252, 241, 0.3);
+}
+
+/* =========================================
+   Content Area
+   ========================================= */
+.game-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    position: relative;
+    z-index: 2;
+}
+
+.game-header {
+    margin-bottom: 8px;
+}
+
+.game-title {
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: var(--text-main);
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+/* =========================================
+   Badges & Tags
+   ========================================= */
+.review-wrapper {
+    margin-bottom: 16px;
+}
+
+.review-badge {
+    display: inline-block;
+    background: rgba(102, 252, 241, 0.1);
+    color: var(--neon-cyan);
+    padding: 4px 10px;
+    border-radius: var(--radius-badge);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: 1px solid rgba(102, 252, 241, 0.2);
+}
+
+.game-tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
+.tag {
+    font-size: 0.7rem;
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text-muted);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.game-card:hover .tag {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--text-main);
+}
+
+/* =========================================
+   Footer & Action Buttons
+   ========================================= */
+.game-footer {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 16px;
+}
+
+.price-tag {
+    font-size: 1.4rem;
+    font-weight: 900;
+}
+
+.price-paid {
+    color: var(--text-main);
+}
+
+.price-free {
+    color: var(--neon-cyan);
+    text-shadow: 0 0 10px rgba(102, 252, 241, 0.4);
+}
+
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end; /* <--- Pushes the buttons to the right edge */
+    margin-left: auto; /* Ensures the container itself stays pegged to the right */
+}
+
+/* Primary "ADD TO CART" Button */
+.btn-primary {
+    background: linear-gradient(45deg, var(--neon-magenta), #ff4d4d);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: var(--radius-badge);
+    font-weight: 800;
+    font-size: 0.9rem;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all var(--transition-fast);
+    box-shadow: 0 4px 15px rgba(255, 0, 127, 0.3);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+    .btn-primary:hover {
+        transform: scale(1.05);
+        box-shadow: 0 6px 20px rgba(255, 0, 127, 0.6);
+        background: linear-gradient(45deg, #ff4d4d, var(--neon-magenta));
+    }
+
+    .btn-primary:active {
+        transform: scale(0.95);
+    }
+
+/* Secondary Icon Button (Steam) */
+.btn-icon {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--text-main);
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-badge);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: all var(--transition-fast);
+}
+
+    .btn-icon:hover {
+        background: var(--text-main);
+        color: var(--bg-body);
+        transform: scale(1.05);
+    }
+/* עיצוב לתגיות המערכת הפעלה במקום אייקונים */
+.platform-overlay {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: flex;
+    gap: 4px;
+    z-index: 2;
+}
+
+.os-badge {
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(4px);
+    color: var(--neon-cyan);
+    font-size: 0.65rem;
+    font-weight: 800;
+    padding: 3px 6px;
+    border-radius: 4px;
+    border: 1px solid rgba(102, 252, 241, 0.3);
+    letter-spacing: 0.5px;
+}
+
+/* יישור מושלם של ה-SVGs שלנו */
+.review-badge svg,
+.btn-primary svg,
+.btn-icon svg {
+    vertical-align: text-bottom;
+    margin-right: 4px;
+}
+
+.btn-icon svg {
+    margin-right: 0; /* לכפתור הלינק שאין בו טקסט */
+}
+
+/* =========================================
+   Store Header & Controls (Neon Theme)
+   ========================================= */
+.store-header {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 30px 40px 10px 40px;
+}
+
+.store-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding-bottom: 15px;
+}
+
+.store-title {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: var(--text-main);
+    letter-spacing: 1px;
+}
+
+.store-subtitle {
+    margin: 5px 0 0 0;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+/* "My Games" Outline Button */
+.btn-outline-neon {
+    border: 2px solid var(--neon-cyan);
+    color: var(--neon-cyan);
+    background: transparent;
+    padding: 8px 20px;
+    border-radius: var(--radius-badge);
+    font-weight: 700;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: var(--transition-fast);
+}
+
+    .btn-outline-neon:hover {
+        background: rgba(102, 252, 241, 0.1);
+        box-shadow: 0 0 15px rgba(102, 252, 241, 0.4);
+    }
+
+/* Controls Row (Dropdown & Filters) */
+.store-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--bg-card);
+    padding: 10px;
+    border-radius: var(--radius-badge);
+    margin-bottom: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Neon Dropdown */
+.neon-select {
+    background: var(--bg-body);
+    color: var(--text-main);
+    border: 1px solid rgba(102, 252, 241, 0.3);
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    outline: none;
+    cursor: pointer;
+    min-width: 200px;
+}
+
+    .neon-select:focus {
+        border-color: var(--neon-cyan);
+    }
+
+/* Filter Button Group */
+.filter-group {
+    display: flex;
+    gap: 5px;
+}
+
+.filter-btn {
+    background: transparent;
+    border: 1px solid transparent;
+    color: var(--text-muted);
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: var(--transition-fast);
+}
+
+    .filter-btn:hover {
+        color: var(--text-main);
+        background: rgba(255, 255, 255, 0.05);
+    }
+
+    /* The Active State for the clicked filter */
+    .filter-btn.active {
+        background: rgba(102, 252, 241, 0.15);
+        color: var(--neon-cyan);
+        border: 1px solid var(--neon-cyan);
+        box-shadow: 0 0 10px rgba(102, 252, 241, 0.2) inset;
+    }
+
+/* =========================================
+   Store Header & Controls (Neon Theme)
+   ========================================= */
+.store-header {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 30px 40px 10px 40px;
+}
+
+.store-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding-bottom: 15px;
+}
+
+.store-title {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: var(--text-main);
+    letter-spacing: 1px;
+}
+
+.store-subtitle {
+    margin: 5px 0 0 0;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+/* "My Games" Outline Button */
+.btn-outline-neon {
+    border: 2px solid var(--neon-cyan);
+    color: var(--neon-cyan);
+    background: transparent;
+    padding: 8px 20px;
+    border-radius: var(--radius-badge);
+    font-weight: 700;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: var(--transition-fast);
+}
+
+    .btn-outline-neon:hover {
+        background: rgba(102, 252, 241, 0.1);
+        box-shadow: 0 0 15px rgba(102, 252, 241, 0.4);
+    }
+
+/* Controls Row (Dropdown & Filters) */
+.store-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--bg-card);
+    padding: 10px;
+    border-radius: var(--radius-badge);
+    margin-bottom: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Neon Dropdown */
+.neon-select {
+    background: var(--bg-body);
+    color: var(--text-main);
+    border: 1px solid rgba(102, 252, 241, 0.3);
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    outline: none;
+    cursor: pointer;
+    min-width: 200px;
+}
+
+    .neon-select:focus {
+        border-color: var(--neon-cyan);
+    }
+
+/* Filter Button Group */
+.filter-group {
+    display: flex;
+    gap: 5px;
+}
+
+.filter-btn {
+    background: transparent;
+    border: 1px solid transparent;
+    color: var(--text-muted);
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: var(--transition-fast);
+}
+
+    .filter-btn:hover {
+        color: var(--text-main);
+        background: rgba(255, 255, 255, 0.05);
+    }
+
+    /* The Active State for the clicked filter */
+    .filter-btn.active {
+        background: rgba(102, 252, 241, 0.15);
+        color: var(--neon-cyan);
+        border: 1px solid var(--neon-cyan);
+        box-shadow: 0 0 10px rgba(102, 252, 241, 0.2) inset;
+    }
+
+/* Centered Load Button Area */
+.load-section {
+    display: flex;
+    justify-content: center;
+    padding: 40px 0;
+}
+
+.btn-large {
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+}
+.btn-large {
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+}
+
+/* Add this to your existing CSS file if you want the Remove button to look perfect */
+.btn-remove {
+    justify-content: center; /* Centers the text inside the button */
+    box-shadow: 0 4px 15px rgba(255, 77, 77, 0.3);
+}
+
+    .btn-remove:hover {
+        box-shadow: 0 6px 20px rgba(255, 77, 77, 0.5);
+    }
+
+/* Container styling for flexbox and spacing */
+.filter-section {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    margin: 20px 0;
+    width: 100%;
+    max-width: 600px; /* תוחם את הרוחב במסכים גדולים */
+}
+
+    /* Text Input Field Styling */
+    .filter-section input[type="text"] {
+        flex-grow: 1; /* גורם לתיבת הטקסט לתפוס את רוב המקום */
+        padding: 12px 16px;
+        font-size: 16px;
+        color: #ffffff;
+        background-color: #2a2a2a; /* צבע רקע כהה שמתאים לספריית משחקים */
+        border: 2px solid #3a3a3a;
+        border-radius: 8px;
+        outline: none;
+        transition: all 0.3s ease;
+    }
+
+        .filter-section input[type="text"]::placeholder {
+            color: #999999;
+        }
+
+        /* Focus state when the user clicks the input */
+        .filter-section input[type="text"]:focus {
+            border-color: #4da6ff; /* מסגרת כחולה/בהירה כשלוחצים עליו */
+            box-shadow: 0 0 8px rgba(77, 166, 255, 0.3);
+            background-color: #333333;
+        }
+
+    /* Search Button Styling */
+    .filter-section button {
+        padding: 12px 24px;
+        font-size: 16px;
+        font-weight: bold;
+        color: #ffffff;
+        /* גרדיאנט כחול שמשתלב יפה ככפתור פעולה ראשי */
+        background: linear-gradient(45deg, #007bff, #0056b3);
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+        .filter-section button:hover {
+            transform: translateY(-2px); /* קפיצה קטנה למעלה */
+            box-shadow: 0 6px 15px rgba(0, 123, 255, 0.4);
+        }
+
+        .filter-section button:active {
+            transform: translateY(0); /* חזרה למטה בעת הלחיצה */
+        }
+
+/* Responsive Design for Mobile Devices (Smartphones) */
+@media (max-width: 500px) {
+    .filter-section {
+        flex-direction: column; /* מסדר את האלמנטים אחד מתחת לשני */
+        gap: 15px;
+    }
+
+        .filter-section button {
+            width: 100%; /* הכפתור תופס את כל הרוחב במובייל ללחיצה קלה יותר */
+        }
+}
+
+/* =========================================
+   User Area (Greeting & Logout)
+   ========================================= */
+#userArea {
+    display: flex;
+    justify-content: flex-end; /* יישור לימין */
+    align-items: center;
+    gap: 20px;
+    padding: 15px 40px;
+    background: rgba(11, 12, 16, 0.9); /* רקע כהה חצי שקוף */
+    border-bottom: 1px solid rgba(102, 252, 241, 0.1);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+#greetingMessage {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #66fcf1; /* תכלת נאון */
+    text-shadow: 0 0 5px rgba(102, 252, 241, 0.6), 0 0 10px rgba(102, 252, 241, 0.3);
+    letter-spacing: 1px;
+    padding-right: 1200px;
+}
+
+#logoutBtn {
+    padding: 8px 24px;
+    background-color: transparent;
+    border: 2px solid #ff007f; /* ורוד-אדום נאון */
+    color: #ff007f;
+    font-weight: bold;
+    font-size: 0.9rem;
+    border-radius: 6px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    transition: all 0.3s ease; 
+}
+
+    #logoutBtn:hover {
+        background-color: #ff007f;
+        color: #ffffff;
+        box-shadow: 0 0 10px rgba(255, 0, 127, 0.8), 0 0 20px rgba(255, 0, 127, 0.5);
+        transform: translateY(-2px);
+    }
+
+    #logoutBtn:active {
+        transform: translateY(0);
+        box-shadow: 0 0 5px rgba(255, 0, 127, 0.8);
+    }
+
+/* =========================================
+   Header Actions (My Games)
+   ========================================= */
+
+/* מסדר את שני הכפתורים בשורה אחת עם רווח ביניהם */
+.header-actions {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+/* עיצוב כפתור הניהול החדש */
+.btn-manage-neon {
+    padding: 10px 20px;
+    background: linear-gradient(90deg, #33ccff, #007bff); /* מעבר צבעים כחול-תכלת */
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+    .btn-manage-neon:hover {
+        background: linear-gradient(90deg, #4da6ff, #33ccff);
+        box-shadow: 0 0 15px rgba(51, 204, 255, 0.6); /* הילת נאון תכלת */
+        transform: translateY(-2px);
+        color: #ffffff;
+    }
+
+/* עיצוב תג ה-ID על הכרטיסייה */
+.game-card {
+    position: relative; /* מאפשר לתג להיות ממוקם מעל התמונה */
+}
+
+.game-id-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: rgba(11, 12, 16, 0.85); /* רקע כהה שקוף */
+    color: #66fcf1; /* תכלת נאון */
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    border: 1px solid #66fcf1;
+    z-index: 5;
+    box-shadow: 0 0 10px rgba(102, 252, 241, 0.3);
+    pointer-events: none; /* שלא יפריע ללחיצות על הכרטיסייה */
+}
+
